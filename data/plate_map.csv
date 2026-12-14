@@ -1,0 +1,16 @@
+well,condition,replicate
+A1,BLANK,1
+A2,BLANK,2
+A3,BLANK,3
+B1, Control,1
+B2, Control,2
+B3, Control,3
+C1,condition a,1
+C2,condition a,2
+C3,condition a,3
+D1,Condition B ,1
+D2,Condition B ,2
+D3,Condition B ,3
+E1,Condition C,1
+E2,Condition C,2
+E3,Condition C,3

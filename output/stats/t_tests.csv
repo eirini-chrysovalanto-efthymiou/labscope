@@ -1,0 +1,4 @@
+condition,time_h,n,mean,control_mean,difference,t,p_value,significant
+Condition A,12.0,3,1477.866667,985.4,492.466667,12.249387,0.000994,True
+Condition B,12.0,3,1030.4,985.4,45.0,1.741908,0.157508,False
+Condition C,12.0,3,2172.4,985.4,1187.0,45.669763,2e-06,True

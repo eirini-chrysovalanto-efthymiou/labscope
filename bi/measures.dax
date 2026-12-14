@@ -1,0 +1,29 @@
+// LabScope - Power BI measures. Add each one with "New measure" (Home tab).
+// Model: FactMeasurement[well] -> DimSample[well] -> DimSample[condition_id] -> DimCondition[condition_id]
+// Only valid points (is_valid = 1) are used, exactly like the Python and SQL analysis.
+
+Valid Points =
+    CALCULATE ( COUNTROWS ( FactMeasurement ), FactMeasurement[is_valid] = 1 )
+
+Excluded Points =
+    CALCULATE ( COUNTROWS ( FactMeasurement ), FactMeasurement[is_valid] = 0 )
+
+Data Quality % =
+    DIVIDE ( [Valid Points], COUNTROWS ( FactMeasurement ) )
+
+Mean Signal =
+    CALCULATE ( AVERAGE ( FactMeasurement[corrected_signal] ), FactMeasurement[is_valid] = 1 )
+
+// STDEV.S = sample standard deviation (divides by n-1), the same as pandas .std()
+SD Signal =
+    CALCULATE ( STDEV.S ( FactMeasurement[corrected_signal] ), FactMeasurement[is_valid] = 1 )
+
+SEM Signal =
+    DIVIDE ( [SD Signal], SQRT ( [Valid Points] ) )
+
+// The Control mean for the same time point, whatever condition is on the row.
+Control Mean =
+    CALCULATE ( [Mean Signal], REMOVEFILTERS ( DimCondition ), DimCondition[role] = "control" )
+
+Fold Change vs Control =
+    DIVIDE ( [Mean Signal], [Control Mean] )

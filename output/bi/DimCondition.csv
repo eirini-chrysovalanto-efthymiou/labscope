@@ -1,0 +1,6 @@
+condition_id,condition_name,role,sort_order
+1,Blank,blank,1
+2,Control,control,2
+3,Condition A,test,3
+4,Condition B,test,4
+5,Condition C,test,5

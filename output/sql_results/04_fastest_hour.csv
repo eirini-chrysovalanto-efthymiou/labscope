@@ -1,0 +1,5 @@
+condition_name,fastest_hour,increase
+Control,6 -> 7 h,194.4
+Condition A,5 -> 6 h,315.8
+Condition B,6 -> 7 h,222.8
+Condition C,6 -> 7 h,442.5

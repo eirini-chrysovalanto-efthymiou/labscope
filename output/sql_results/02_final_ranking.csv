@@ -1,0 +1,5 @@
+rank,condition_name,mean_signal,n
+1,Condition C,2172.4,3
+2,Condition A,1477.9,3
+3,Condition B,1030.4,3
+4,Control,985.4,3

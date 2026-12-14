@@ -1,0 +1,32 @@
+{
+  "dataset": "Synthetic demonstration data (not a real experiment)",
+  "audit": {
+    "raw_rows": 14,
+    "duplicate_rows_removed": 1,
+    "cells": 195,
+    "missing": 1,
+    "saturated": 1,
+    "not_a_number": 0,
+    "negative": 1,
+    "outlier": 1,
+    "valid_points": 191
+  },
+  "last_hour": 12.0,
+  "final_mean_signal": {
+    "Condition A": 1477.9,
+    "Condition B": 1030.4,
+    "Condition C": 2172.4,
+    "Control": 985.4
+  },
+  "final_sd": {
+    "Condition A": 61.1,
+    "Condition B": 29.7,
+    "Condition C": 30.1,
+    "Control": 33.5
+  },
+  "p_values_vs_control": {
+    "Condition A": 0.000994,
+    "Condition B": 0.157508,
+    "Condition C": 2e-06
+  }
+}
